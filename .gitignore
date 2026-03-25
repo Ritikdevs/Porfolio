@@ -1,5 +1,4 @@
-# Ignore all images
-images/
+
 
 # Ignore node_modules if any
 node_modules/
